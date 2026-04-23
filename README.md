@@ -41,5 +41,7 @@ vehicles-dashboard/
 
 ## Despliegue
 
-La aplicación está desplegada en Render y es accesible públicamente. [El link se agregará una vez desplegada]
+La aplicación está desplegada en Render y es accesible públicamente en la siguiente URL:
+
+https://vehicles-dashboard-wo2x.onrender.com
 
